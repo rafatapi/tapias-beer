@@ -9,3 +9,16 @@
 .brand img{width:156px;height:76px;object-fit:contain;filter:drop-shadow(0 4px 12px rgba(0,0,0,.35))}
 .brand img,footer img{border:0;outline:0;background:transparent;box-shadow:none}
 
+/* Chopp */
+.draft-section{display:grid;grid-template-columns:1.28fr .72fr;min-height:720px;background:#171411;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.draft-visual{position:relative;min-height:720px;overflow:hidden}
+.draft-visual:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 55%,#171411 100%);pointer-events:none}
+.draft-visual img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.draft-copy{align-self:center;padding:90px max(6vw,48px) 90px 45px;position:relative;z-index:2}
+.draft-copy h2{font:700 clamp(58px,6.5vw,100px)/.86 "Barlow Condensed",sans-serif;text-transform:uppercase;margin:22px 0}
+.draft-copy>p:not(.kicker){color:#aaa096;line-height:1.8;max-width:520px}
+.draft-detail{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0 8px}
+.draft-detail span{border:1px solid #423a33;color:#c7b9aa;padding:10px 13px;text-transform:uppercase;letter-spacing:.12em;font-size:9px}
+@media(max-width:950px){.draft-section{grid-template-columns:1fr}.draft-visual{min-height:560px}.draft-visual:after{background:linear-gradient(180deg,transparent 65%,#171411 100%)}.draft-copy{padding:70px max(7vw,30px) 90px}}
+@media(max-width:620px){.draft-visual{min-height:390px}.draft-copy{padding:55px 22px 75px}.draft-copy h2{font-size:56px}.draft-detail{gap:7px}.draft-detail span{padding:9px 10px}}
+
