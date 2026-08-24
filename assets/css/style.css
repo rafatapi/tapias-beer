@@ -22,3 +22,22 @@
 @media(max-width:950px){.draft-section{grid-template-columns:1fr}.draft-visual{min-height:560px}.draft-visual:after{background:linear-gradient(180deg,transparent 65%,#171411 100%)}.draft-copy{padding:70px max(7vw,30px) 90px}}
 @media(max-width:620px){.draft-visual{min-height:390px}.draft-copy{padding:55px 22px 75px}.draft-copy h2{font-size:56px}.draft-detail{gap:7px}.draft-detail span{padding:9px 10px}}
 
+/* Verificação de idade */
+.age-locked{overflow:hidden}
+.age-gate[hidden]{display:none}
+.age-gate{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:20px;opacity:0;transition:opacity .3s ease}
+.age-gate.active{opacity:1}
+.age-gate-backdrop{position:absolute;inset:0;background:rgba(6,5,4,.88);backdrop-filter:blur(14px)}
+.age-card{position:relative;width:min(560px,100%);padding:42px 48px 46px;text-align:center;background:linear-gradient(145deg,#211e1b,#100f0e);border:1px solid #4c4035;box-shadow:0 35px 100px rgba(0,0,0,.7)}
+.age-card:before{content:"18+";position:absolute;top:22px;right:24px;font:700 24px "Barlow Condensed",sans-serif;color:var(--gold);border:1px solid var(--gold);border-radius:50%;width:52px;height:52px;display:grid;place-items:center}
+.age-card img{width:165px;height:105px;object-fit:contain;margin:0 auto 22px}
+.age-card h2{font:700 clamp(38px,5vw,58px)/.95 "Barlow Condensed",sans-serif;text-transform:uppercase;margin:16px 0}
+.age-card>p:not(.kicker):not(.age-warning){max-width:440px;margin:0 auto;color:#aaa096;line-height:1.65}
+.age-actions{display:grid;grid-template-columns:1fr auto;gap:10px;margin-top:30px}
+.age-actions button{border:1px solid var(--gold);padding:16px 20px;cursor:pointer;text-transform:uppercase;letter-spacing:.1em;font-size:10px;font-weight:700}
+.age-confirm{background:var(--gold);color:#151311}
+.age-deny{background:transparent;color:var(--cream)}
+.age-actions button:hover,.age-actions button:focus-visible{outline:2px solid var(--cream);outline-offset:3px}
+.age-warning{margin:28px 0 0!important;padding:16px;border:1px solid #654735;color:#d8aa61!important;text-transform:uppercase;letter-spacing:.08em;font-size:11px;line-height:1.6}
+@media(max-width:620px){.age-card{padding:34px 22px 30px}.age-card:before{width:44px;height:44px;top:16px;right:16px;font-size:20px}.age-card img{width:135px;height:90px}.age-actions{grid-template-columns:1fr}.age-actions button{width:100%}}
+

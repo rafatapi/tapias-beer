@@ -1,5 +1,30 @@
 'use strict';
 
+const ageGate = document.querySelector('#age-gate');
+const ageConfirm = document.querySelector('#age-confirm');
+const ageDeny = document.querySelector('#age-deny');
+const ageStorageKey = 'tapiasBeerAgeConfirmed';
+
+if (localStorage.getItem(ageStorageKey) !== 'true') {
+  ageGate.hidden = false;
+  document.body.classList.add('age-locked');
+  requestAnimationFrame(() => ageGate.classList.add('active'));
+  ageConfirm.focus();
+}
+
+ageConfirm.addEventListener('click', () => {
+  localStorage.setItem(ageStorageKey, 'true');
+  ageGate.classList.remove('active');
+  document.body.classList.remove('age-locked');
+  setTimeout(() => { ageGate.hidden = true; }, 300);
+});
+
+ageDeny.addEventListener('click', () => {
+  ageGate.querySelector('.age-actions').hidden = true;
+  ageGate.querySelector('.age-warning').hidden = false;
+  ageGate.querySelector('#age-description').textContent = 'O acesso à página não será liberado.';
+});
+
 const beers = [
   { name:'Cream Ale', slug:'cream-ale', category:'leve', color:'#f4c991', ibu:'8–20', abv:'4,2–5,6%', description:'Clara, suave e equilibrada, com perfil limpo e alta facilidade de beber.' },
   { name:'Hop Lager', slug:'hop-lager', category:'lupulado', color:'#cde56a', ibu:'50–70', abv:'5,6–7,9%', description:'Base de lager com presença marcante de lúpulo e final seco e refrescante.' },
