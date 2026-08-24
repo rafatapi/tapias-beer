@@ -43,7 +43,7 @@
 
 /* Hero v2: composição única evita o efeito transparente do mix-blend-mode. */
 .hero-bottles-composite{height:min(72vh,710px);align-self:end;overflow:visible}
-.hero-copy{z-index:4}.hero-bottles-image{position:absolute;z-index:1;right:-8vw;bottom:-70px;width:min(75vw,1120px);max-width:none;height:auto;object-fit:contain;filter:drop-shadow(0 38px 36px rgba(0,0,0,.62))}
+.hero-copy{z-index:4}.hero-bottles-image{position:absolute;z-index:1;right:-8vw;bottom:-70px;width:min(70vw,1050px);max-width:none;height:auto;object-fit:contain;filter:drop-shadow(0 38px 36px rgba(0,0,0,.62))}
 .hero-bottles-composite .hero-year{z-index:1;opacity:.65}
 @media(max-width:1100px){.hero-bottles-image{right:-17vw;width:min(92vw,1050px)}}
 @media(max-width:950px){.hero-bottles-composite{height:590px}.hero-bottles-image{width:min(120vw,980px);right:50%;transform:translateX(50%);bottom:-55px}}
