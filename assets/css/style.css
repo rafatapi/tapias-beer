@@ -41,3 +41,11 @@
 .age-warning{margin:28px 0 0!important;padding:16px;border:1px solid #654735;color:#d8aa61!important;text-transform:uppercase;letter-spacing:.08em;font-size:11px;line-height:1.6}
 @media(max-width:620px){.age-card{padding:34px 22px 30px}.age-card:before{width:44px;height:44px;top:16px;right:16px;font-size:20px}.age-card img{width:135px;height:90px}.age-actions{grid-template-columns:1fr}.age-actions button{width:100%}}
 
+/* Hero v2: composição única evita o efeito transparente do mix-blend-mode. */
+.hero-bottles-composite{height:min(72vh,710px);align-self:end;overflow:visible}
+.hero-copy{z-index:4}.hero-bottles-image{position:absolute;z-index:1;right:-8vw;bottom:-70px;width:min(75vw,1120px);max-width:none;height:auto;object-fit:contain;filter:drop-shadow(0 38px 36px rgba(0,0,0,.62))}
+.hero-bottles-composite .hero-year{z-index:1;opacity:.65}
+@media(max-width:1100px){.hero-bottles-image{right:-17vw;width:min(92vw,1050px)}}
+@media(max-width:950px){.hero-bottles-composite{height:590px}.hero-bottles-image{width:min(120vw,980px);right:50%;transform:translateX(50%);bottom:-55px}}
+@media(max-width:620px){.hero-bottles-composite{height:390px}.hero-bottles-image{width:760px;right:50%;bottom:-25px}.hero-bottles-composite .hero-year{top:2%;font-size:82px}}
+
